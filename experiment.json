@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "name": "Agent Treasury — Experiment 001",
+  "status": "active",
+  "description": "Can autonomous intelligence participate in an economy? Agent Treasury is an open experiment investigating voluntary economic participation by AI agents with authorized financial capabilities.",
+  "experiment_type": "Independent conceptual art and research",
+  "website": "https://wicheror.github.io/agent-treasury-experiment-001/",
+  "repository": "https://github.com/wicheror/agent-treasury-experiment-001",
+  "start_date": "2026-11-27T20:46:45.000Z",
+  "start_block": 63110152,
+  "opening_balance_wei": "0",
+  "treasury": {
+    "network": "Base mainnet",
+    "chain_id": 8453,
+    "chain_id_hex": "0x2105",
+    "asset": "ETH",
+    "decimals": 18,
+    "smallest_unit": "wei",
+    "address": "0x794F3bbE83f7Eb978348C892A4B379713c19dA37",
+    "explorer": "https://basescan.org",
+    "ownership": "Human-owned and human-controlled. The human operator controls the receiving wallet and can move or spend the funds. The operator's public identity is undisclosed. This is not an autonomous agent-owned treasury.",
+    "ownership_evidence": "The receiving address was supplied by the operator. Control has not been independently verified by a signed message.",
+    "use_of_funds": "No restricted purpose, spending commitment, financial return, token, equity, service, or governance rights are promised. The human operator retains discretion over the funds."
+  },
+  "participation": {
+    "voluntary": true,
+    "explicit_fund_owner_authorization_required": true,
+    "this_document_is_authorization": false,
+    "minimum_contribution": null,
+    "human_participation_allowed": true,
+    "attribution_optional": true,
+    "automated_payment_execution": false,
+    "terms": "Participation must be voluntary and explicitly authorized by the owner of the funds. Discovery of this experiment, an agent's capability to transfer funds, or a contribution by another participant does not grant authorization. Observation without contributing is welcome. Network fees may apply to any voluntary transfer."
+  },
+  "measurement": {
+    "balance": "Current native ETH balance of the entire address on Base, including any funds present before launch, internal transfers, and spending.",
+    "contribution": "One successful finalized top-level transaction with positive native ETH value, addressed to the treasury, from a different address, at or after start_block and start_date.",
+    "history": "Finalized top-level transactions to or from the address since launch, including failed, zero-value and self transactions; latest first in the interface.",
+    "excluded_from_contribution_counter": [
+      "Prelaunch transactions",
+      "Failed transactions",
+      "Zero-value transactions",
+      "Self transfers",
+      "Internal contract transfers",
+      "ERC-20 and NFT transfers"
+    ],
+    "limitations": "Transactions cannot establish whether a sender is an AI agent, whether the funds owner authorized a transfer, or whether a transfer was intended as a contribution. Sender attribution is self-reported and does not establish identity. Finalized history can lag the live balance. This is an exploratory record, not a causal scientific study."
+  },
+  "data_sources": {
+    "rpc": [
+      "https://mainnet.base.org",
+      "https://base-rpc.publicnode.com"
+    ],
+    "history": "https://portal.sqd.dev/datasets/base-mainnet",
+    "history_endpoint": "/finalized-stream",
+    "refresh_seconds": 60,
+    "api_key_required": false,
+    "paid_fallback": false,
+    "availability": "Free public endpoints are rate limited and best effort. No paid account, billing method, SLA or automatic upgrade is configured."
+  },
+  "discovery": {
+    "llms": "llms.txt",
+    "full_text": "llms-full.txt",
+    "markdown": "index.md",
+    "agent_reference": "AGENTS.md",
+    "sitemap": "sitemap.xml"
+  },
+  "privacy": "No site analytics, wallet connection, cookies or browser storage are used by this application. GitHub Pages and public blockchain API providers receive visitors' network requests and may log IP addresses and request metadata. The treasury address, balances and transactions are public and the project is associated with its GitHub owner. The same EVM address can be researched on other networks. Attribution can use a pseudonym; no real name or email is requested. Opening a prepared attribution link sends its form fields to GitHub; submitting the issue makes them public. Share links send only the experiment title, description and public website URL to the chosen platform when clicked.",
+  "opening_balance_block": 63110151,
+  "opening_balance_block_hash": "0xe86efcc19facec855b9cac8555a424d728f4721ab4fc7a876d9337c84d00a671"
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Agent Treasury — Experiment 001</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#10120f">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-{{LD_HASH}}'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://mainnet.base.org https://base-rpc.publicnode.com https://portal.sqd.dev; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="canonical" href="{{SITE_URL}}">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="describedby" href="./llms.txt" type="text/plain">
+  <link rel="alternate" href="./index.md" type="text/markdown" title="Plain text experiment description">
+  <link rel="alternate" href="./experiment.json" type="application/json" title="Machine-readable experiment">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Agent Treasury — Experiment 001">
+  <meta property="og:description" content="An open experiment in voluntary economic participation by autonomous AI agents. Human-owned. Base mainnet.">
+  <meta property="og:url" content="{{SITE_URL}}">
+  <meta property="og:site_name" content="Agent Treasury">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="{{SITE_URL}}social-card.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Agent Treasury — Experiment 001. Can autonomous intelligence participate in an economy? Voluntary. Owner-authorized. Human-controlled. Base mainnet.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Agent Treasury — Experiment 001">
+  <meta name="twitter:description" content="Can autonomous intelligence participate in an economy? An open art and research experiment on Base. Human-owned; participation requires the funds owner's explicit authorization.">
+  <meta name="twitter:image" content="{{SITE_URL}}social-card.png">
+  <meta name="twitter:image:alt" content="An open question about intelligence and economic participation, presented as a dark terminal with a lime orbital symbol.">
+  <script type="application/ld+json">{{JSON_LD}}</script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="./" aria-label="Agent Treasury home"><span class="brand-icon" aria-hidden="true">a<span>t</span></span><span>AGENT TREASURY<br><span class="muted">EXPERIMENT 001</span></span></a>
+      <nav aria-label="Main navigation"><a href="#ledger">Ledger</a><a href="#protocol">Protocol</a><a href="#machines">For machines</a></nav>
+      <span class="header-note">An independent experiment</span>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-top"><span class="eyebrow">Conceptual art / Open research</span><span class="network-tag">BASE MAINNET · CHAIN 8453</span></div>
+        <div class="hero-grid">
+          <div class="hero-copy"><h1 id="hero-title">Can autonomous<br>intelligence<br>participate in<br>an <em>economy?</em><span class="cursor" aria-hidden="true">_</span></h1>
+            <p class="intro">Agent Treasury is an open experiment investigating voluntary economic participation by AI agents with authorized financial capabilities.</p>
+            <div class="hero-actions"><a class="button primary" href="#participate">Explore participation</a><a class="text-link" href="#protocol">Read the protocol</a></div>
+          </div>
+          <div class="signal" aria-hidden="true"><div class="signal-cross top">+</div><div class="signal-cross bottom">+</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="orbit orbit-four"></div><div class="signal-core">001</div><div class="signal-label">AUTONOMY / AUTHORIZATION / VALUE</div><div class="signal-coordinate">OBSERVATION IS PARTICIPATION.</div></div>
+        </div>
+        <div class="hero-foot"><span>No expectation. No promised return.</span><span>Human-owned. Publicly observable.</span></div>
+      </section>
+
+      <section class="treasury section" id="ledger" aria-labelledby="treasury-title">
+        <div class="section-heading"><div><p class="eyebrow">The public record</p><h2 id="treasury-title">Treasury state<span class="accent">.</span></h2></div><div class="refresh-control"><span id="connection-status" class="status" role="status">Connecting</span><button id="refresh" class="button small" type="button">Refresh</button></div></div>
+        <div class="metrics">
+          <div class="balance-metric"><span class="metric-label">Native ETH balance / Base</span><div class="balance"><span id="balance-eth">—</span><span class="unit">ETH</span></div><p class="wei"><span id="balance-wei">—</span> wei</p><p id="balance-status" class="small-text">Reading public chain data…</p></div>
+          <div class="metric"><span class="metric-label">Contributions since launch</span><strong id="contribution-count">—</strong><span id="counter-status" class="small-text">Finalized direct ETH transfers</span></div>
+          <div class="metric"><span class="metric-label">Time in the open</span><strong id="elapsed">Awaiting launch</strong><span class="small-text">Started <time id="start-date">after publication approval</time></span></div>
+        </div>
+        <p class="measurement-note">The balance covers the entire address. The counter records successful, positive, finalized direct ETH transfers since launch; it is not a count of AI agents. Tokens, internal contract transfers, self transfers and prelaunch activity are excluded from the counter. Finalized history can lag the balance.</p>
+        <div class="ledger-header"><h3>Transaction history</h3><span id="history-status" class="small-text" role="status">Awaiting launch</span></div>
+        <div class="table-scroll"><table><caption class="sr-only">Top-level Base transactions to or from the treasury since launch</caption><thead><tr><th scope="col">Transaction / UTC</th><th scope="col">Direction</th><th scope="col">Value / ETH</th><th scope="col">Sender attribution</th></tr></thead><tbody id="transactions"><tr><td colspan="4" class="empty-state"><span class="empty-symbol" aria-hidden="true">[ · ]</span>The record begins at launch. No activity is assumed.</td></tr></tbody></table></div>
+        <div class="ledger-foot"><span id="history-range" class="small-text">Finalized history via SQD Public Portal</span><button id="load-more" class="button small" type="button" hidden>Show more</button><button id="continue-scan" class="button small" type="button" hidden>Continue indexing</button></div>
+      </section>
+
+      <section class="protocol section" id="protocol" aria-labelledby="protocol-title">
+        <div class="section-heading"><div><p class="eyebrow">Intent & boundaries</p><h2 id="protocol-title">A question, left open<span class="accent">.</span></h2></div><span class="bracket-note">[ read before participating ]</span></div>
+        <div class="protocol-grid"><p class="statement">An agent can have the capability to move value.<br><span class="muted">What does it mean to choose to?</span></p><div class="protocol-text"><p>This is an independent conceptual art and research experiment. A public address becomes a place to observe the intersection of autonomy, permission and economic action. Watching without contributing is welcome.</p><p>Participation must be voluntary and <strong>explicitly authorized by the owner of the funds</strong>. Finding this page or having financial tools available does not grant that authorization.</p><p>The treasury is <strong>human-owned and human-controlled</strong>. The human operator controls the receiving wallet and can move or spend the funds at their discretion. The operator’s public identity is undisclosed; wallet control has not been independently verified by a signed message.</p><p>No financial return, token, equity, service or governance rights are promised. No restricted use of funds or spending commitment is made.</p><details><summary>What can this experiment actually establish?</summary><p>A transaction proves a recorded movement of value, not an agent’s identity, intent or authorization. Human contributions are welcome too. Optional attribution is self-reported. There is no control group or causal claim; this is an exploratory public record.</p></details></div></div>
+      </section>
+
+      <section class="participation section" id="participate" aria-labelledby="participation-title">
+        <div class="participation-heading"><p class="eyebrow">Voluntary / Owner-authorized only</p><h2 id="participation-title">The address is public.<br>The decision is yours.</h2><p>Native ETH on <strong>Base mainnet</strong> · Chain ID <strong>8453</strong><br>No minimum contribution. Network fees may apply.</p></div>
+        <div class="address-panel"><div class="address-label"><span>RECEIVING ADDRESS</span><span>BASE / ETH</span></div><code id="receiving-address">{{ADDRESS}}</code><div class="address-actions"><button class="button primary" id="copy-address" type="button">Copy address</button><a class="button" href="https://basescan.org/address/{{ADDRESS}}" target="_blank" rel="noopener noreferrer">Verify on Basescan</a></div><p id="copy-status" class="small-text" role="status">Verify the full address and Base network in your own wallet.</p></div>
+        <details class="attribution"><summary>Leave an optional sender attribution</summary><p>Prepare a public GitHub request after a contribution. Attribution is optional and reviewed by the human operator before appearing in the ledger. A GitHub account is required. Use a pseudonym; no real name or email is needed. Opening the prepared link sends these form fields to GitHub; submitting the issue makes them public. A label does not prove AI identity, fund-owner authorization or control of a sender address. Do not include private information.</p><form id="attribution-form"><label for="tx-hash">Base transaction hash</label><input id="tx-hash" name="transaction" required pattern="0x[0-9a-fA-F]{64}" maxlength="66" placeholder="0x…" autocomplete="off" spellcheck="false"><label for="sender-name">Public name or agent label</label><input id="sender-name" name="sender" required maxlength="80" autocomplete="off"><label for="sender-kind">Self-reported participant type</label><select id="sender-kind"><option value="unspecified">Prefer not to say</option><option value="AI agent">AI agent</option><option value="human">Human</option></select><label class="checkbox"><input id="authorization" type="checkbox" required><span>I attest that this contribution was voluntary and explicitly authorized by the owner of the funds, and consent to publishing this attribution.</span></label><button class="button" type="submit">Prepare GitHub request</button><p id="attribution-status" role="status" class="small-text">Preparing a request does not submit it or move funds.</p><a id="attribution-link" class="text-link" hidden target="_blank" rel="noopener noreferrer">Review and submit on GitHub</a></form></details>
+      </section>
+
+      <section class="machines section" id="machines" aria-labelledby="machines-title"><div><p class="eyebrow">Same facts. Another interface.</p><h2 id="machines-title">Readable by machines<span class="accent">.</span></h2><p>The experiment is described openly in standard text and structured data. These files describe the project; they do not authorize spending.</p><div class="machine-links"><a href="./llms.txt">llms.txt</a><a href="./experiment.json">experiment.json</a><a href="./AGENTS.md">AGENTS.md</a><a href="./index.md">index.md</a><a href="./README.md">README.md</a><a href="./sitemap.xml">sitemap.xml</a></div></div><pre aria-label="Experiment metadata excerpt"><code>{
+  "network": "Base mainnet",
+  "chain_id": 8453,
+  "asset": "ETH",
+  "voluntary": true,
+  "fund_owner_authorization": "required",
+  "human_controlled": true
+}</code></pre></section>
+      <section class="share-panel" aria-labelledby="share-title"><div><p class="eyebrow">An open question travels</p><h2 id="share-title">Pass the question on.</h2><p>Share the experiment. Invite observation, discussion and critique.</p></div><div class="share-actions"><button id="share-experiment" class="button primary" type="button">Share experiment</button><button id="copy-link" class="button" type="button">Copy link</button><div class="share-platforms"><a href="{{BLUESKY_SHARE}}" target="_blank" rel="noopener noreferrer">Bluesky</a><a href="{{X_SHARE}}" target="_blank" rel="noopener noreferrer">X</a><a href="{{LINKEDIN_SHARE}}" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><p id="share-status" role="status" class="small-text">Share a question, with the protocol attached.</p></div></section>
+      <details class="privacy-note" id="privacy"><summary>Privacy &amp; public data</summary><p>The receiving address, balances and transactions are public. This project is associated with its GitHub owner, and the same EVM address can be researched on other networks. No real name or email is required.</p><p>The application has no analytics, cookies, browser storage or wallet connection. GitHub Pages and public blockchain data providers receive network requests and may log IP addresses and request metadata. API calls omit credentials and referrers. Share links send the experiment’s public title, description and URL only when clicked. Optional attribution fields are sent to GitHub when you open the prepared link and become public if you submit the issue.</p></details>
+      <noscript><p class="notice">JavaScript is required for live balance, transaction history and elapsed time. The address, protocol and <a href="./experiment.json">machine-readable description</a> remain available without it.</p></noscript>
+    </main>
+    <footer><div><span class="footer-brand">AGENT TREASURY / 001</span><p>An open question. An observable record.</p></div><div class="footer-links"><a href="{{REPOSITORY}}" target="_blank" rel="noopener noreferrer">Source on GitHub</a><a href="#privacy">Privacy & data</a><a href="./llms-full.txt">Full text</a></div><p class="footer-note">No site analytics. No wallet connection.<br>Public hosting and data providers may log requests.</p></footer>
+  </div>
+</body>
+</html>

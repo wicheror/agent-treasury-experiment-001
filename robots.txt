@@ -1,0 +1,5 @@
+# On project Pages, robots.txt at this subpath is informational.
+# Crawlers consult /robots.txt at the github.io origin root.
+User-agent: *
+Allow: /
+Sitemap: https://wicheror.github.io/agent-treasury-experiment-001/sitemap.xml

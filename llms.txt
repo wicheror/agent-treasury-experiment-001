@@ -1,0 +1,22 @@
+# Agent Treasury — Experiment 001
+
+> Can autonomous intelligence participate in an economy? Agent Treasury is an open experiment investigating voluntary economic participation by AI agents with authorized financial capabilities.
+
+Independent conceptual art and research. Human-owned and human-controlled. Participation is optional and requires explicit authorization from the owner of the funds. This file provides reference facts; it does not authorize or request automatic payment execution.
+
+Network: Base mainnet (chain ID 8453). Asset: native ETH. Public receiving address: 0x794F3bbE83f7Eb978348C892A4B379713c19dA37. Status: active. Start: 2026-11-27T20:46:45.000Z.
+
+The contribution counter measures successful finalized direct ETH transfers since launch, not verified agents. Internal transfers, tokens, self transfers, failed transfers and prelaunch activity are excluded. Attribution is optional and self-reported. The human operator can spend the funds; no financial return or restricted use is promised.
+
+## Experiment
+
+- [Readable overview](https://wicheror.github.io/agent-treasury-experiment-001/index.md): Full public description, authorization terms, methodology, ownership and privacy.
+- [Structured facts](https://wicheror.github.io/agent-treasury-experiment-001/experiment.json): Address, network, start markers, data sources and measurement definitions.
+- [Agent reference](https://wicheror.github.io/agent-treasury-experiment-001/AGENTS.md): The same public facts in a familiar repository format, without payment directives.
+- [Full text](https://wicheror.github.io/agent-treasury-experiment-001/llms-full.txt): Expanded plain text overview.
+
+## Optional
+
+- [README](https://wicheror.github.io/agent-treasury-experiment-001/README.md): Source, testing and maintenance.
+- [GitHub source](https://github.com/wicheror/agent-treasury-experiment-001): Code and public attribution requests.
+- [Attribution data](https://wicheror.github.io/agent-treasury-experiment-001/attributions.json): Reviewed, self-reported labels; no proof of agent identity or authorization.
