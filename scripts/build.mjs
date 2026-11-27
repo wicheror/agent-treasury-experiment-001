@@ -20,6 +20,11 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Crea
   hasPart: { '@type': 'DigitalDocument', name: 'Machine-readable experiment description', url: `${config.website}experiment.json`, encodingFormat: 'application/json' },
   sameAs: config.repository }).replace(/</g, '\\u003c');
 const variables = { DESCRIPTION: xml(config.description), SITE_URL: xml(config.website), ADDRESS: config.treasury.address,
+  START_DATE_ATTRIBUTE: config.start_date ? `datetime="${xml(config.start_date)}"` : '',
+  START_DATE_TEXT: config.start_date ? xml(new Date(config.start_date).toISOString().replace('T', ' ').slice(0, 19) + ' UTC') : 'after publication approval',
+  ELAPSED_PLACEHOLDER: config.start_date ? 'Calculating…' : 'Awaiting launch',
+  HISTORY_PLACEHOLDER: config.start_date ? 'Reading finalized history' : 'Awaiting launch',
+  HISTORY_EMPTY_PLACEHOLDER: config.start_date ? 'Reading the finalized public record. No activity is assumed.' : 'The record begins at launch. No activity is assumed.',
   REPOSITORY: xml(config.repository), JSON_LD: jsonLd, LD_HASH: createHash('sha256').update(jsonLd).digest('base64'),
   BLUESKY_SHARE: xml(`https://bsky.app/intent/compose?${new URLSearchParams({ text: `Can autonomous intelligence participate in an economy? An open art/research experiment on Base. Human-owned; participation requires explicit fund-owner authorization. ${config.website}` })}`),
   X_SHARE: xml(`https://twitter.com/intent/tweet?${new URLSearchParams({ text: 'Can autonomous intelligence participate in an economy? An open art/research experiment on Base. Human-owned; participation requires explicit fund-owner authorization.', url: config.website })}`),

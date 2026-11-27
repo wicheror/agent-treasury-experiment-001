@@ -28,6 +28,11 @@ test('static build resolves project-path URLs, JSON-LD and its CSP hash', async 
   const metadata = JSON.parse(raw);
   assert.equal(metadata.name, config.name);
   assert.equal(metadata.url, config.website);
+  if (config.start_date) {
+    assert.ok(html.includes(`datetime="${config.start_date}"`));
+    assert.ok(html.includes('Reading finalized history'));
+    assert.ok(!html.includes('after publication approval'));
+  }
   assert.ok(html.includes(`sha256-${createHash('sha256').update(raw).digest('base64')}`));
   for (const link of html.matchAll(/(?:href|src)="\.\/([^"#]+)"/g)) await read(`dist/${link[1]}`);
 });
